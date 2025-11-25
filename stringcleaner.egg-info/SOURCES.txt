@@ -1,0 +1,12 @@
+LICENSE
+MANIFEST.in
+README.md
+pyproject.toml
+setup.cfg
+stringcleaner/__init__.py
+stringcleaner/core.py
+stringcleaner.egg-info/PKG-INFO
+stringcleaner.egg-info/SOURCES.txt
+stringcleaner.egg-info/dependency_links.txt
+stringcleaner.egg-info/top_level.txt
+tests/test_core.py
